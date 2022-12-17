@@ -248,6 +248,7 @@ PRODUCT_PACKAGES += \
     DisplayFeaturesOverlayDevonf \
     FrameworksResOverlayDevonf \
     Launcher3OverlayDevonf \
+    OpenDeltaOverlayDevonf \
     PowerOffAlarmOverlayDevonf \
     SettingsOverlayDevonf \
     SettingsProviderOverlayDevonf \
