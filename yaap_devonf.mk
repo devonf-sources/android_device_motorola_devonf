@@ -25,6 +25,4 @@ PRODUCT_MODEL := moto g73 5G
 PRODUCT_GMS_CLIENTID_BASE := android-motorola
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    DeviceName=devonf \
-    BuildDesc="devonf_g_sys-user 14 U1TNS34.82-12-7-27 59ec44-19ca30 release-keys" \
-    BuildFingerprint=motorola/devonf_g_sys/devonf:14/U1TNS34.82-12-7-27/59ec44-19ca30:user/release-keys
+    DeviceName=devonf
