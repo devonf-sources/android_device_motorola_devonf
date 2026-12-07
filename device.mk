@@ -64,7 +64,7 @@ PRODUCT_PACKAGES += \
     audioclient-types-aidl-cpp.vendor
 
 PRODUCT_PACKAGES += \
-    DolbyAtmos \
+    LunarisDolby \
     MtkInCallService
 
 PRODUCT_COPY_FILES += \
