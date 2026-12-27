@@ -222,6 +222,10 @@ $(call inherit-product, device/motorola/devonf-motcamera/device.mk)
 PRODUCT_PACKAGES += \
     MotoActions
 
+# MotoSettings
+PRODUCT_PACKAGES += \
+    MotoSettings
+
 # Neural Networks
 PRODUCT_PACKAGES += \
     android.hardware.neuralnetworks@1.3.vendor

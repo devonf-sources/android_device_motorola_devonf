@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2023 ArrowOS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="moto_settings_app_name">Moto Settings</string>
+
+    <string name="model_number_title">Model number</string>
+    <string name="model_number_pref_title">Model number (SKU)</string>
+    <string name="carrier_title">Software channel (carrier)</string>
+
+    <string name="turbo_charge_title">TurboPower Charging</string>
+    <string name="turbo_enable_title">Enable TurboPower Charging</string>
+    <string name="turbo_charge_summary">Enable TurboPower Charging for fast charging</string>
+    <string name="turbo_charge_current_pref_title">Charging wattage</string>
+    <string name="turbo_mode_one">15W</string>
+    <string name="turbo_mode_two">25W</string>
+    <string name="turbo_mode_three">30W</string>
+</resources>
