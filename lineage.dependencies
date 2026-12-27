@@ -25,14 +25,14 @@
     "branch": "seventeen"
   },
   {
-    "repository": "devonf-sources/android_hardware_mediatek",
+    "repository": "LineageOS/android_hardware_mediatek",
     "target_path": "hardware/mediatek",
-    "branch": "seventeen"
+    "branch": "lineage-24.0"
   },
   {
-    "repository": "devonf-sources/android_device_mediatek_sepolicy_vndr",
+    "repository": "LineageOS/android_device_mediatek_sepolicy_vndr",
     "target_path": "device/mediatek/sepolicy_vndr",
-    "branch": "seventeen"
+    "branch": "lineage-24.0"
   },
   {
     "repository": "LineageOS/android_hardware_motorola",
