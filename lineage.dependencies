@@ -35,6 +35,11 @@
     "branch": "seventeen"
   },
   {
+    "repository": "LineageOS/android_hardware_motorola",
+    "target_path": "device/motorola",
+    "branch": "lineage-24.0"
+  },
+  {
     "repository": "devonf-sources/android_vendor_bcr",
     "target_path": "vendor/bcr",
     "branch": "main"
