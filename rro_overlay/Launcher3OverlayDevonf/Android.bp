@@ -4,6 +4,6 @@
 //
 
 runtime_resource_overlay {
-    name: "LauncherOverlayDevonf",
+    name: "Launcher3OverlayDevonf",
     product_specific: true,
 }

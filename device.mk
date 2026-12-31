@@ -247,7 +247,7 @@ PRODUCT_PACKAGES += \
     CarrierConfigOverlayDevonf \
     DisplayFeaturesOverlayDevonf \
     FrameworksResOverlayDevonf \
-    LauncherOverlayDevonf \
+    Launcher3OverlayDevonf \
     PowerOffAlarmOverlayDevonf \
     SettingsOverlayDevonf \
     SettingsProviderOverlayDevonf \
