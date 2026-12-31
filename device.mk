@@ -99,8 +99,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     libcamera2ndk_vendor
 
-$(call soong_config_set,libcameraservice,ext_lib,//$(DEVICE_PATH):libcameraservice_extension.devonf)
-
 # Display
 PRODUCT_PACKAGES += \
     libhwc2on1adapter \
